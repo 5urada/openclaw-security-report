@@ -1,0 +1,109 @@
+:root {
+  --ifm-color-primary: #1a73e8;
+  --ifm-color-primary-dark: #1765d0;
+  --ifm-color-primary-darker: #165fc4;
+  --ifm-color-primary-darkest: #124ea1;
+  --ifm-color-primary-light: #2d80eb;
+  --ifm-color-primary-lighter: #3987ec;
+  --ifm-color-primary-lightest: #5e9df0;
+  --ifm-code-font-size: 95%;
+  --ifm-font-family-base: 'Inter', system-ui, -apple-system, sans-serif;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #4dabf7;
+  --ifm-color-primary-dark: #339af5;
+  --ifm-color-primary-darker: #2691f4;
+  --ifm-color-primary-darkest: #0b78e3;
+  --ifm-color-primary-light: #67bcf9;
+  --ifm-color-primary-lighter: #74c3f9;
+  --ifm-color-primary-lightest: #a1d8fb;
+  --ifm-background-color: #1a1a2e;
+  --ifm-background-surface-color: #16213e;
+  --ifm-navbar-background-color: #0f3460;
+  --ifm-footer-background-color: #0a1628;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Security report table styling */
+table {
+  font-size: 0.9rem;
+}
+
+table th {
+  white-space: nowrap;
+}
+
+/* Severity-related styling */
+.severity-critical { color: #d32f2f; font-weight: 700; }
+.severity-high { color: #e65100; font-weight: 700; }
+.severity-moderate { color: #f9a825; font-weight: 600; }
+.severity-low { color: #4caf50; font-weight: 600; }
+
+/* Homepage card styling */
+.homepage-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.homepage-card {
+  background: var(--ifm-background-surface-color);
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-decoration: none;
+  color: inherit;
+}
+
+.homepage-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  text-decoration: none;
+  color: inherit;
+}
+
+.homepage-card h3 {
+  margin-top: 0;
+  color: var(--ifm-color-primary);
+}
+
+.homepage-card .card-count {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--ifm-color-primary);
+}
+
+/* Stat bar */
+.stat-bar {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 2rem 0;
+  padding: 1.5rem;
+  background: var(--ifm-background-surface-color);
+  border-radius: 8px;
+  border: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ifm-color-emphasis-600);
+  margin-top: 0.25rem;
+}
