@@ -77,6 +77,10 @@ const config: Config = {
           position: 'left',
           items: [
             {
+              to: '/docs/exec-allowlist/',
+              label: 'Exec Allowlist',
+            },
+            {
               to: '/docs/gateway-api/',
               label: 'Gateway & API',
             },
@@ -85,20 +89,24 @@ const config: Config = {
               label: 'Channel Integration',
             },
             {
-              to: '/docs/browser-tooling/',
-              label: 'Browser Tooling',
-            },
-            {
               to: '/docs/file-process-system/',
               label: 'File & Process System',
             },
             {
-              to: '/docs/agent-prompt-runtime/',
-              label: 'Agent & Prompt Runtime',
+              to: '/docs/sandbox-isolation/',
+              label: 'Sandbox Isolation',
+            },
+            {
+              to: '/docs/browser-tooling/',
+              label: 'Browser Tooling',
             },
             {
               to: '/docs/plugin-skill-system/',
               label: 'Plugin & Skill System',
+            },
+            {
+              to: '/docs/agent-prompt-runtime/',
+              label: 'Agent & Prompt Runtime',
             },
           ],
         },
@@ -133,17 +141,19 @@ const config: Config = {
         {
           title: 'Vulnerability Surfaces',
           items: [
+            {label: 'Exec Allowlist', to: '/docs/exec-allowlist/'},
             {label: 'Gateway & API', to: '/docs/gateway-api/'},
             {label: 'Channel Integration', to: '/docs/channel-integration/'},
-            {label: 'Browser Tooling', to: '/docs/browser-tooling/'},
+            {label: 'File & Process System', to: '/docs/file-process-system/'},
           ],
         },
         {
           title: 'More Surfaces',
           items: [
-            {label: 'File & Process System', to: '/docs/file-process-system/'},
-            {label: 'Agent & Prompt Runtime', to: '/docs/agent-prompt-runtime/'},
+            {label: 'Sandbox Isolation', to: '/docs/sandbox-isolation/'},
+            {label: 'Browser Tooling', to: '/docs/browser-tooling/'},
             {label: 'Plugin & Skill System', to: '/docs/plugin-skill-system/'},
+            {label: 'Agent & Prompt Runtime', to: '/docs/agent-prompt-runtime/'},
           ],
         },
       ],

@@ -7,7 +7,7 @@ import SeverityBadge from '@site/src/components/SeverityBadge';
 
 # Authentication bypass in sandbox browser bridge server
 
-<SeverityBadge severity="High" />
+<SeverityBadge severity="Critical" />
 
 ## Overview
 

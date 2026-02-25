@@ -11,8 +11,8 @@ Vulnerabilities in third-party messaging platform integrations including Slack, 
 
 ## Summary Statistics
 
-- **Total Advisories:** 20
-- **Critical:** 1 | **High:** 14 | **Moderate:** 5 | **Low:** 0
+- **Total Advisories:** 35
+- **Critical:** 1 | **High:** 11 | **Moderate:** 15 | **Low:** 5 | **Unknown:** 3
 
 ## Advisory Table
 
@@ -38,6 +38,21 @@ Vulnerabilities in third-party messaging platform integrations including Slack, 
 | [GHSA-rwj8-p9vq-25gv](/docs/channel-integration/ghsa-rwj8-p9vq-25gv) | LFI in BlueBubbles media path handling | High | TODO |
 | [GHSA-x22m-j5qq-j49m](/docs/channel-integration/ghsa-x22m-j5qq-j49m) | Two SSRF via sendMediaFeishu and markdown image fetching in Feishu extension | High | TODO |
 | [GHSA-chm2-m3w2-wcxm](/docs/channel-integration/ghsa-chm2-m3w2-wcxm) | Google Chat spoofing - allowlist authorized mutable email despite sender-ID mismatch | High | TODO |
+| [GHSA-mc68-q9jw-2h3v](/docs/channel-integration/ghsa-mc68-q9jw-2h3v) | Command Injection in Clawdbot Docker Execution via PATH Environment Variable | Low | TODO |
+| [GHSA-h656-5vcf-cm23](/docs/channel-integration/ghsa-h656-5vcf-cm23) | Telegram: Unauthorized Senders Trigger Media Download and Disk Write Before Access Check | Moderate | TODO |
+| [GHSA-vqx8-9xxw-f2m7](/docs/channel-integration/ghsa-vqx8-9xxw-f2m7) | voice-call Twilio webhook replay could bypass manager dedupe because normalized event IDs were randomized per parse | Moderate | TODO |
+| [GHSA-mfg5-7q5g-f37j](/docs/channel-integration/ghsa-mfg5-7q5g-f37j) | voice-call media stream validated streams after upgrade, which could allow pre-start unauthenticated sockets to increase resource pressure | Moderate | TODO |
+| [GHSA-j4xf-96qf-rx69](/docs/channel-integration/ghsa-j4xf-96qf-rx69) | Feishu allowFrom authorization bypass via display-name collision | Moderate | TODO |
+| [GHSA-4cqv-h74h-93j4](/docs/channel-integration/ghsa-4cqv-h74h-93j4) | Discord `allowFrom` slug-collision authorization bypass | Moderate | TODO |
+| [GHSA-xwcr-v472-8hhr](/docs/channel-integration/ghsa-xwcr-v472-8hhr) | TTS model directives allowed provider switching by default | Moderate | TODO |
+| [GHSA-vj3g-5px3-gr46](/docs/channel-integration/ghsa-vj3g-5px3-gr46) | Path traversal in Feishu media temp-file naming allows writes outside os.tmpdir() | Moderate | TODO |
+| [GHSA-c6hr-w26q-c636](/docs/channel-integration/ghsa-c6hr-w26q-c636) | ReDoS and regex injection via unescaped Feishu mention metadata in RegExp construction | Moderate | TODO |
+| [GHSA-5mx2-2mgw-x8rm](/docs/channel-integration/ghsa-5mx2-2mgw-x8rm) | BlueBubbles beta plugin webhook auth hardening (remove passwordless fallback) | Moderate | TODO |
+| [GHSA-2prf-9cw7-fq62](/docs/channel-integration/ghsa-2prf-9cw7-fq62) | OC-91: WhatsApp reaction action bypasses JID authorization for allowFrom-restricted targets | Low | TODO |
+| [GHSA-2mc2-g238-722j](/docs/channel-integration/ghsa-2mc2-g238-722j) | iMessage remote attachment SCP hardening (strict host-key checks and remoteHost validation) | Moderate | TODO |
+| [GHSA-wh94-p5m6-mr7j](/docs/channel-integration/ghsa-wh94-p5m6-mr7j) | Discord moderation authorization used untrusted sender identity in tool-driven flows | Low | TODO |
+| [GHSA-chf7-jq6g-qrwv](/docs/channel-integration/ghsa-chf7-jq6g-qrwv) | OC-17: Telegram bot token exposure via logs | Low | TODO |
+| [GHSA-6hf3-mhgc-cm65](/docs/channel-integration/ghsa-6hf3-mhgc-cm65) | OC-07: Session tool visibility hardening and Telegram webhook secret fallback | Moderate | TODO |
 
 ## Pattern Analysis
 
@@ -65,3 +80,18 @@ TODO: Provide narrative analysis of the vulnerability patterns observed in this 
 - [GHSA-rwj8-p9vq-25gv: LFI in BlueBubbles media path handling](/docs/channel-integration/ghsa-rwj8-p9vq-25gv)
 - [GHSA-x22m-j5qq-j49m: Two SSRF via sendMediaFeishu and markdown image fetching in Feishu extension](/docs/channel-integration/ghsa-x22m-j5qq-j49m)
 - [GHSA-chm2-m3w2-wcxm: Google Chat spoofing - allowlist authorized mutable email despite sender-ID mismatch](/docs/channel-integration/ghsa-chm2-m3w2-wcxm)
+- [GHSA-mc68-q9jw-2h3v: Command Injection in Clawdbot Docker Execution via PATH Environment Variable](/docs/channel-integration/ghsa-mc68-q9jw-2h3v)
+- [GHSA-h656-5vcf-cm23: Telegram: Unauthorized Senders Trigger Media Download and Disk Write Before Access Check](/docs/channel-integration/ghsa-h656-5vcf-cm23)
+- [GHSA-vqx8-9xxw-f2m7: voice-call Twilio webhook replay could bypass manager dedupe](/docs/channel-integration/ghsa-vqx8-9xxw-f2m7)
+- [GHSA-mfg5-7q5g-f37j: voice-call media stream validated streams after upgrade](/docs/channel-integration/ghsa-mfg5-7q5g-f37j)
+- [GHSA-j4xf-96qf-rx69: Feishu allowFrom authorization bypass via display-name collision](/docs/channel-integration/ghsa-j4xf-96qf-rx69)
+- [GHSA-4cqv-h74h-93j4: Discord allowFrom slug-collision authorization bypass](/docs/channel-integration/ghsa-4cqv-h74h-93j4)
+- [GHSA-xwcr-v472-8hhr: TTS model directives allowed provider switching by default](/docs/channel-integration/ghsa-xwcr-v472-8hhr)
+- [GHSA-vj3g-5px3-gr46: Path traversal in Feishu media temp-file naming allows writes outside os.tmpdir()](/docs/channel-integration/ghsa-vj3g-5px3-gr46)
+- [GHSA-c6hr-w26q-c636: ReDoS and regex injection via unescaped Feishu mention metadata in RegExp construction](/docs/channel-integration/ghsa-c6hr-w26q-c636)
+- [GHSA-5mx2-2mgw-x8rm: BlueBubbles beta plugin webhook auth hardening (remove passwordless fallback)](/docs/channel-integration/ghsa-5mx2-2mgw-x8rm)
+- [GHSA-2prf-9cw7-fq62: OC-91: WhatsApp reaction action bypasses JID authorization](/docs/channel-integration/ghsa-2prf-9cw7-fq62)
+- [GHSA-2mc2-g238-722j: iMessage remote attachment SCP hardening](/docs/channel-integration/ghsa-2mc2-g238-722j)
+- [GHSA-wh94-p5m6-mr7j: Discord moderation authorization used untrusted sender identity](/docs/channel-integration/ghsa-wh94-p5m6-mr7j)
+- [GHSA-chf7-jq6g-qrwv: OC-17: Telegram bot token exposure via logs](/docs/channel-integration/ghsa-chf7-jq6g-qrwv)
+- [GHSA-6hf3-mhgc-cm65: OC-07: Session tool visibility hardening and Telegram webhook secret fallback](/docs/channel-integration/ghsa-6hf3-mhgc-cm65)

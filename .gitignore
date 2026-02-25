@@ -26,3 +26,5 @@ yarn-error.log*
 # Generated scripts
 generate-docs.cjs
 generate-docs.mjs
+
+entries.json

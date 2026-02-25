@@ -1,13 +1,13 @@
 ---
-title: "GHSA-xw4p-pw82-hqr7: Sandbox skill mirroring path traversal - writes outside sandbox workspace"
+title: "GHSA-xw4p-pw82-hqr7: Sandbox skill mirroring path traversal could write outside the sandbox workspace"
 sidebar_label: "GHSA-xw4p-pw82-hqr7"
 ---
 
 import SeverityBadge from '@site/src/components/SeverityBadge';
 
-# Sandbox skill mirroring path traversal - writes outside sandbox workspace
+# Sandbox skill mirroring path traversal could write outside the sandbox workspace
 
-<SeverityBadge severity="Moderate" />
+<SeverityBadge severity="Unknown" />
 
 ## Overview
 
@@ -21,7 +21,7 @@ TODO: Write 1-2 sentence summary of this vulnerability.
 |-------|-------|
 | **GHSA ID** | GHSA-xw4p-pw82-hqr7 |
 | **CVE** | TODO |
-| **Severity** | Moderate |
+| **Severity** | Unknown |
 | **CVSS Score** | TODO |
 | **Published** | Feb 15, 2026 |
 | **Published By** | steipete |

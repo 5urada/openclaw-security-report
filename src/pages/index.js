@@ -5,52 +5,68 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 
 const categories = [
   {
-    title: 'Gateway & API',
-    count: 18,
-    description: 'Core gateway server, WebSocket API, authentication, SSRF guards, and configuration management.',
-    link: '/docs/gateway-api/',
-    critical: 1,
+    title: 'Exec Allowlist',
+    count: 46,
+    description: 'Bypasses targeting safeBins, system.run shell wrappers, exec approval pipeline, PATH hijacking, and shell env injection.',
+    link: '/docs/exec-allowlist/',
+    critical: 0,
     high: 10,
   },
   {
+    title: 'Gateway & API',
+    count: 40,
+    description: 'Core gateway server, WebSocket API, authentication, SSRF guards, and configuration management.',
+    link: '/docs/gateway-api/',
+    critical: 0,
+    high: 13,
+  },
+  {
     title: 'Channel Integration',
-    count: 20,
+    count: 35,
     description: 'Slack, Telegram, MS Teams, Twitch, Matrix, Google Chat, and 10+ other messaging platform integrations.',
     link: '/docs/channel-integration/',
     critical: 1,
-    high: 14,
-  },
-  {
-    title: 'Browser Tooling',
-    count: 8,
-    description: 'Browser relay, Chrome DevTools Protocol, extension relay, browser control endpoints, and file operations.',
-    link: '/docs/browser-tooling/',
-    critical: 0,
-    high: 8,
+    high: 11,
   },
   {
     title: 'File & Process System',
-    count: 19,
+    count: 30,
     description: 'File I/O, media handling, archive extraction (Zip Slip), process management, and system-level interactions.',
     link: '/docs/file-process-system/',
-    critical: 0,
-    high: 8,
-  },
-  {
-    title: 'Agent & Prompt Runtime',
-    count: 4,
-    description: 'Exec approval bypasses, prompt injection vectors, session isolation failures, and command parsing issues.',
-    link: '/docs/agent-prompt-runtime/',
     critical: 0,
     high: 4,
   },
   {
+    title: 'Sandbox Isolation',
+    count: 17,
+    description: 'Docker/container escape, workspace-only boundary violations, noVNC authentication gaps, and sandbox config integrity failures.',
+    link: '/docs/sandbox-isolation/',
+    critical: 1,
+    high: 2,
+  },
+  {
+    title: 'Browser Tooling',
+    count: 9,
+    description: 'Browser relay, Chrome DevTools Protocol, extension relay, browser control endpoints, and file operations.',
+    link: '/docs/browser-tooling/',
+    critical: 0,
+    high: 6,
+  },
+  {
     title: 'Plugin & Skill System',
-    count: 4,
+    count: 7,
     description: 'Plugin installation path traversal, hook module loading, skill mirroring, and dev tooling scripts.',
     link: '/docs/plugin-skill-system/',
     critical: 1,
     high: 0,
+  },
+  {
+    title: 'Agent & Prompt Runtime',
+    count: 6,
+    description: 'Exec approval bypasses, prompt injection vectors, session isolation failures, and command parsing issues.',
+    link: '/docs/agent-prompt-runtime/',
+    critical: 0,
+    high: 3,
   },
 ];
 
@@ -58,7 +74,7 @@ function StatBar() {
   return (
     <div className="stat-bar">
       <div className="stat-item">
-        <div className="stat-number">73</div>
+        <div className="stat-number">190</div>
         <div className="stat-label">Total Advisories</div>
       </div>
       <div className="stat-item">
@@ -66,16 +82,20 @@ function StatBar() {
         <div className="stat-label">Critical</div>
       </div>
       <div className="stat-item">
-        <div className="stat-number" style={{ color: '#e65100' }}>44</div>
+        <div className="stat-number" style={{ color: '#e65100' }}>49</div>
         <div className="stat-label">High</div>
       </div>
       <div className="stat-item">
-        <div className="stat-number" style={{ color: '#f9a825' }}>23</div>
+        <div className="stat-number" style={{ color: '#f9a825' }}>102</div>
         <div className="stat-label">Moderate</div>
       </div>
       <div className="stat-item">
-        <div className="stat-number" style={{ color: '#4caf50' }}>3</div>
+        <div className="stat-number" style={{ color: '#4caf50' }}>17</div>
         <div className="stat-label">Low</div>
+      </div>
+      <div className="stat-item">
+        <div className="stat-number" style={{ color: '#9e9e9e' }}>19</div>
+        <div className="stat-label">Unknown</div>
       </div>
     </div>
   );
@@ -115,9 +135,9 @@ export default function Home() {
             {siteConfig.tagline}
           </p>
           <p style={{ maxWidth: '700px', margin: '0 auto', lineHeight: 1.6 }}>
-            A comprehensive analysis of <strong>73 security advisories</strong> disclosed
+            A comprehensive analysis of <strong>190 security advisories</strong> disclosed
             against the OpenClaw project between January–February 2026, categorized
-            across six vulnerability surface areas.
+            across eight vulnerability surface areas.
           </p>
         </div>
 
