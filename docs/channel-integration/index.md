@@ -7,7 +7,7 @@ title: "Channel Integration"
 
 ## Attack Surface Definition
 
-Vulnerabilities in third-party messaging platform integrations including Slack, Telegram, MS Teams, Discord, Matrix, Twitch, Google Chat, iMessage, Nostr, Nextcloud Talk, Feishu, BlueBubbles, and Tlon/Urbit.
+Vulnerabilities in third-party messaging platform integrations spanning three sub-patterns: (1) allowlist authorization bypasses where sender identity checks rely on mutable platform fields (display names, usernames) rather than immutable identifiers; (2) webhook authentication failures where inbound platform requests are accepted without cryptographic verification, often exploitable via loopback or proxy trust exceptions; and (3) channel-scoped information disclosure and injection, where authenticated channel adapters leak credentials or accept malicious content into the processing pipeline. The Feishu extension accounts for a disproportionate share of sub-pattern 3, reflecting the complexity of its media and mention handling.
 
 ## Summary Statistics
 

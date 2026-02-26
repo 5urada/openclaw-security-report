@@ -7,7 +7,7 @@ title: "Agent & Prompt Runtime"
 
 ## Attack Surface Definition
 
-Vulnerabilities in the agent execution runtime including prompt injection vectors, exec approval/allowlist bypasses, session isolation failures, and command parsing inconsistencies.
+Vulnerabilities in the LLM reasoning layer and session management infrastructure, including prompt injection, system prompt confidentiality failures, cross-session context leakage, and context window manipulation. Excludes exec policy enforcement, which is treated separately.
 
 ## Summary Statistics
 

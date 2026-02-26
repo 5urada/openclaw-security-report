@@ -7,7 +7,7 @@ title: "File & Process System"
 
 ## Attack Surface Definition
 
-Vulnerabilities in file I/O operations, media handling, archive extraction, path traversal in file operations, process management, and system-level interactions.
+Vulnerabilities in file I/O, media handling, archive extraction, and host-level process integration, spanning four sub-patterns: (1) path traversal and symlink exploitation in archive and file operations; (2) SSRF guard bypasses via non-standard IP address representations; (3) denial-of-service via resource exhaustion from unchecked input sizes; and (4) injection of unsanitized content into host-privileged operations including service file generation and task scheduler scripts. The SSRF sub-pattern is architecturally distinct from Gateway SSRF — these bypass the outbound fetch guard rather than the inbound connection handler.
 
 ## Summary Statistics
 
