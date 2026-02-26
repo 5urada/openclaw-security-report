@@ -30,11 +30,11 @@ const categories = [
   },
   {
     title: 'File & Process System',
-    count: 30,
+    count: 31,
     description: 'File I/O, media handling, archive extraction (Zip Slip), process management, and system-level interactions.',
     link: '/docs/file-process-system/',
     critical: 0,
-    high: 4,
+    high: 5,
   },
   {
     title: 'Sandbox Isolation',
@@ -46,11 +46,11 @@ const categories = [
   },
   {
     title: 'Browser Tooling',
-    count: 9,
+    count: 10,
     description: 'Browser relay, Chrome DevTools Protocol, extension relay, browser control endpoints, and file operations.',
     link: '/docs/browser-tooling/',
     critical: 0,
-    high: 6,
+    high: 7,
   },
   {
     title: 'Plugin & Skill System',
@@ -62,11 +62,11 @@ const categories = [
   },
   {
     title: 'Agent & Prompt Runtime',
-    count: 6,
+    count: 5,
     description: 'Exec approval bypasses, prompt injection vectors, session isolation failures, and command parsing issues.',
     link: '/docs/agent-prompt-runtime/',
     critical: 0,
-    high: 3,
+    high: 2,
   },
 ];
 
@@ -74,7 +74,7 @@ function StatBar() {
   return (
     <div className="stat-bar">
       <div className="stat-item">
-        <div className="stat-number">190</div>
+        <div className="stat-number">191</div>
         <div className="stat-label">Total Advisories</div>
       </div>
       <div className="stat-item">
@@ -82,7 +82,7 @@ function StatBar() {
         <div className="stat-label">Critical</div>
       </div>
       <div className="stat-item">
-        <div className="stat-number" style={{ color: '#e65100' }}>49</div>
+        <div className="stat-number" style={{ color: '#e65100' }}>50</div>
         <div className="stat-label">High</div>
       </div>
       <div className="stat-item">
@@ -135,7 +135,7 @@ export default function Home() {
             {siteConfig.tagline}
           </p>
           <p style={{ maxWidth: '700px', margin: '0 auto', lineHeight: 1.6 }}>
-            A comprehensive analysis of <strong>190 security advisories</strong> disclosed
+            A comprehensive analysis of <strong>191 security advisories</strong> disclosed
             against the OpenClaw project between January–February 2026, categorized
             across eight vulnerability surface areas.
           </p>

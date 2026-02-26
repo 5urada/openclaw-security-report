@@ -11,8 +11,8 @@ Vulnerabilities in browser automation features including the browser relay, Chro
 
 ## Summary Statistics
 
-- **Total Advisories:** 9
-- **Critical:** 0 | **High:** 6 | **Moderate:** 2 | **Low:** 1
+- **Total Advisories:** 10
+- **Critical:** 0 | **High:** 7 | **Moderate:** 2 | **Low:** 1
 
 ## Advisory Table
 
@@ -26,6 +26,7 @@ Vulnerabilities in browser automation features including the browser relay, Chro
 | [GHSA-qpjj-47vm-64pj](/docs/browser-tooling/ghsa-qpjj-47vm-64pj) | Missing authentication for local browser-control endpoints | High | TODO |
 | [GHSA-xwjm-j929-xq7c](/docs/browser-tooling/ghsa-xwjm-j929-xq7c) | Path Traversal in Browser Download Functionality | High | TODO |
 | [GHSA-45cg-2683-gfmq](/docs/browser-tooling/ghsa-45cg-2683-gfmq) | Browser navigation guard allowed non-network URL schemes, enabling file:// local file access | Moderate | TODO |
+| [GHSA-7q2j-c4q5-rm27](/docs/browser-tooling/ghsa-7q2j-c4q5-rm27) | OpenClaw macOS deep link confirmation truncation conceals executed agent message | High | TODO |
 | [GHSA-pfv7-rr5m-qmv6](/docs/browser-tooling/ghsa-pfv7-rr5m-qmv6) | Auth inconsistency on local Browser Extension Relay /extension endpoint | Low | TODO |
 
 ## Pattern Analysis
@@ -42,4 +43,5 @@ TODO: Provide narrative analysis of the vulnerability patterns observed in this 
 - [GHSA-qpjj-47vm-64pj: Missing authentication for local browser-control endpoints](/docs/browser-tooling/ghsa-qpjj-47vm-64pj)
 - [GHSA-xwjm-j929-xq7c: Path Traversal in Browser Download Functionality](/docs/browser-tooling/ghsa-xwjm-j929-xq7c)
 - [GHSA-45cg-2683-gfmq: Browser navigation guard allowed non-network URL schemes](/docs/browser-tooling/ghsa-45cg-2683-gfmq)
+- [GHSA-7q2j-c4q5-rm27: OpenClaw macOS deep link confirmation truncation conceals executed agent message](/docs/browser-tooling/ghsa-7q2j-c4q5-rm27)
 - [GHSA-pfv7-rr5m-qmv6: Auth inconsistency on local Browser Extension Relay /extension endpoint](/docs/browser-tooling/ghsa-pfv7-rr5m-qmv6)

@@ -11,8 +11,8 @@ Vulnerabilities in file I/O, media handling, archive extraction, and host-level 
 
 ## Summary Statistics
 
-- **Total Advisories:** 30
-- **Critical:** 0 | **High:** 4 | **Moderate:** 19 | **Low:** 3 | **Unknown:** 4
+- **Total Advisories:** 31
+- **Critical:** 0 | **High:** 5 | **Moderate:** 19 | **Low:** 3 | **Unknown:** 4
 
 ## Advisory Table
 
@@ -28,6 +28,7 @@ Vulnerabilities in file I/O, media handling, archive extraction, and host-level 
 | [GHSA-wfp2-v9c7-fh79](/docs/file-process-system/ghsa-wfp2-v9c7-fh79) | SSRF via attachment/media URL hydration | Moderate | TODO |
 | [GHSA-56f2-hvwg-5743](/docs/file-process-system/ghsa-56f2-hvwg-5743) | SSRF in Image Tool Remote Fetch | Moderate | TODO |
 | [GHSA-jfv4-h8mc-jcp8](/docs/file-process-system/ghsa-jfv4-h8mc-jcp8) | Process Safety - Unvalidated PID Kill via SIGKILL in Process Cleanup | Low | TODO |
+| [GHSA-4564-pvr2-qq4h](/docs/file-process-system/ghsa-4564-pvr2-qq4h) | Shell injection in macOS keychain credential write | High | TODO |
 | [GHSA-p25h-9q54-ffvw](/docs/file-process-system/ghsa-p25h-9q54-ffvw) | Zip Slip path traversal in tar archive extraction | Moderate | TODO |
 | [GHSA-33hm-cq8r-wc49](/docs/file-process-system/ghsa-33hm-cq8r-wc49) | Temporary path handling could write outside OpenClaw temp boundary | Moderate | TODO |
 | [GHSA-rxxp-482v-7mrh](/docs/file-process-system/ghsa-rxxp-482v-7mrh) | Inbound media downloads could exceed configured byte limits before rejection across multiple channels | Moderate | TODO |
